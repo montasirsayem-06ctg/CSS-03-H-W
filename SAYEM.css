@@ -1,0 +1,51 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.FOG{
+    
+    width: 1200px;
+    margin: auto;
+}
+a {
+    text-decoration: none;
+}
+.LOG,ol{
+    list-style-type: none;
+}
+nav {
+    box-shadow:0 1px 1px rgba(0, 0, 0, .2);
+}
+nav .LOG{
+display: flex;
+    justify-content: space-evenly;
+}
+nav .LOG li a{
+    display: inline-block;
+    padding: 12px 15px;
+    color: rgb(99, 192, 12);
+}
+nav .LOG li a:hover{
+    color: rgba(134, 14, 40, 0.486);
+}
+nav .LOG li:first-child{
+    position: relative;
+}
+nav .LOG li:first-child ul{
+    visibility: hidden;
+    top: 80%;
+    
+    position: absolute;
+    box-shadow:0 1px 1px rgba(51, 122, 3, 0.815);
+    list-style-type: none;
+    width: 100%
+    
+    
+ 
+}
+nav .LOG li:first-child:hover ul{
+    top: 45px;
+    visibility: visible;
+}
